@@ -95,7 +95,7 @@ Hook must be registered in Claude Code settings as a Stop hook:
     "Stop": [{
       "hooks": [{
         "type": "command",
-        "command": "$HOME/.claude/claude-code-announcer/hooks/announcer.sh"
+        "command": "~/.claude/claude-code-announcer/hooks/announcer.sh"
       }]
     }]
   }

@@ -27,7 +27,7 @@ if [ ! -f "$SETTINGS_FILE" ]; then
         "hooks": [
           {
             "type": "command",
-            "command": "$HOME/.claude/claude-code-announcer/hooks/announcer.sh"
+            "command": "~/.claude/claude-code-announcer/hooks/announcer.sh"
           }
         ]
       }
@@ -39,8 +39,7 @@ EOF
 else
     echo "⚠️  Settings file exists at $SETTINGS_FILE"
     echo "   Add this hook configuration manually:"
-    # shellcheck disable=SC2016
-    echo '   "Stop": [{"hooks": [{"type": "command", "command": "$HOME/.claude/claude-code-announcer/hooks/announcer.sh"}]}]'
+    echo '   "hooks": {"Stop": [{"hooks": [{"type": "command", "command": "~/.claude/claude-code-announcer/hooks/announcer.sh"}]}]}'
 fi
 
 if ! command -v jq >/dev/null 2>&1; then
