@@ -28,7 +28,7 @@ A Claude Code Stop hook that plays iconic UT announcer sounds when Claude confir
 
 1. Clone this repository to `~/.claude/claude-code-announcer`:
 ```sh
-git clone <repo-url> ~/.claude/claude-code-announcer
+git clone https://github.com/tvararu/claude-code-announcer ~/.claude/claude-code-announcer
 cd ~/.claude/claude-code-announcer
 ```
 
