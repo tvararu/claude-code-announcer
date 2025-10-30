@@ -1,0 +1,14 @@
+[tools]
+shellcheck = "latest"
+
+[tasks.test]
+description = "Run test suite"
+run = "./test/test.sh"
+
+[tasks.shellcheck]
+description = "Run shellcheck on all shell scripts"
+run = "shellcheck hooks/announcer.sh install.sh test/test.sh"
+
+[tasks.ci]
+description = "Run shellcheck and tests"
+run = "mise shellcheck ::: test"

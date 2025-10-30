@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mise ci:*)",
+      "Bash(mise shellcheck:*)",
+      "Bash(mise test:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
