@@ -1,0 +1,9 @@
+[Setup]
+LocalProduct=Announcer voice pack
+ReadMe=System\announcer voice pack.txt
+SetupWindowTitle=Announcer voice pack
+AutoplayWindowTitle=Announcer voice pack Options
+ProductURL=none
+VersionURL=none
+Developer=clutch152
+DeveloperURL=none

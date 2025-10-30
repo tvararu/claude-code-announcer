@@ -1,6 +1,6 @@
 #!/bin/sh
 
-SOUNDS_DIR="$HOME/.claude/claude-code-announcer/sounds"
+SOUNDS_DIR="${CLAUDE_ANNOUNCER_SOUNDS_DIR:-$HOME/.claude/claude-code-announcer/sounds}"
 LOG_FILE="/tmp/claude-announcer-debug.log"
 STATE_FILE="$HOME/.claude/claude-code-announcer/state"
 TRIGGER_PATTERN="absolutely right"

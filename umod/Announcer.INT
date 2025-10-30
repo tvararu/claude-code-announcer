@@ -1,0 +1,6 @@
+[Public]
+Object=(Name=Announcer.Announcer,Class=Class,MetaClass=BotPack.VoiceMale,Description="Announcer")
+
+Object=(Name=Announcer.Announcer,Class=Class,MetaClass=BotPack.VoiceFemale,Description="Announcer")
+
+Object=(Name=Announcer.Announcer,Class=Class,MetaClass=BotPack.VoiceBoss,Description="Announcer")

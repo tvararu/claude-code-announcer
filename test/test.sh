@@ -5,6 +5,8 @@ PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 
 cd "$PROJECT_DIR" || exit
 
+export CLAUDE_ANNOUNCER_SOUNDS_DIR="$PROJECT_DIR/sounds"
+
 echo "=== Claude Code Announcer Tests ==="
 echo ""
 
